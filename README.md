@@ -99,3 +99,4 @@ A curated list of awesome EDH / MTG Commander resources
 - [Spellgs](https://spellgs.com/) - Find weekly Commander nights at US local game stores, with proxy and bracket policies
 - [Spellpods](https://spellpods.com/) - Post or join a Commander pod at your local game store by bracket and proxy level
 - [The Black Grimoire](https://theblackgrimoire.com) - Free Commander and Brawl deck builder that ranks cards from public decklists and builds from your own collection and budget.
+- [T-deck](https://t-deck.com) - Free Commander deck builder that links every card by what it does, from the card scripts of Forge. Paste a list from Moxfield, Archidekt or MTGO, no login, to see why each card is in the deck, its links and its combos. Every card also has a public page with combos, similar cards and commanders.
