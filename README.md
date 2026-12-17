@@ -99,3 +99,5 @@ A curated list of awesome EDH / MTG Commander resources
 - [Spellgs](https://spellgs.com/) - Find weekly Commander nights at US local game stores, with proxy and bracket policies
 - [Spellpods](https://spellpods.com/) - Post or join a Commander pod at your local game store by bracket and proxy level
 - [The Black Grimoire](https://theblackgrimoire.com) - Free Commander and Brawl deck builder that ranks cards from public decklists and builds from your own collection and budget.
+
+- [MTG Deck Lab](https://mtgdecklab.app) - Free Magic: The Gathering deck builder and Commander tools, including a Commander bracket checker, mana base calculator based on Frank Karsten's counts, opening-hand playtester, and hypergeometric mulligan calculator.
