@@ -90,6 +90,7 @@ A curated list of awesome EDH / MTG Commander resources
 - [Farseek](https://farseek.ai) - AI Commander deckbuilder — discover upgrades, chat through cuts, and brew from your collection. Grounded in live Scryfall search and oracle text.
 - [EDHLAB](https://edhlab.gg) - Playtest decks and play commander online for free.
 - [The Index](https://tcgstrat.com/index) - Pricing and expected-value tracking for single cards and sealed product
+- [Simmander: cheapest Commander decks](https://simmander.app/cheapest/commander-decks) - Preconstructed Commander decks in stock at USA stores, cheapest first, with a price chart for each deck.
 - [MTG Cards Buy](https://www.mtgcardsbuy.com) - AI deck building, playtesting, collection management, streaming, collaboration, and MTG marketplace.
 - [Sleeved](https://sleeved.to) - Free tracker for where each physical copy of your cards is sleeved across your decks: how many are free, which deck has the one you need, and moving a copy from one deck to another. Imports deck lists and collection CSVs.
 - [ArcaneMetriX](https://arcanemetrix.com/) - A deckbuilder focused on ease of use & visual aids for learning about your decks. Also supports collection tracking & scheduling/tracking your pod's games.
